@@ -1,0 +1,6 @@
+{
+  "name": "G2Q",
+  "description": "G2Q standalone flyer generation studio for virtual and physical events utilizing local procedural artwork and AI assist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
